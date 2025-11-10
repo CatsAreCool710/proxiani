@@ -11,15 +11,15 @@ const defaultConfigJSON = JSON.stringify({
  mapSpecialCP1252: true,
  proxyListen: [
   {
-   host: 'localhost',
+   host: '::',
    port: 1234,
   },
   {
-   host: 'localhost',
+   host: '::',
    port: 1236,
   },
   {
-   host: 'localhost',
+   host: '::',
    port: 8888,
   },
  ],

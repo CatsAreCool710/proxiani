@@ -73,8 +73,11 @@ class Proxy {
      process.setUncaughtExceptionCaptureCallback(null);
      global.proxianiRestarted = true;
      const proxy = require('./main.js');
-     if (Array.isArray(proxy.consoleLog) && proxy.consoleLog.unshift(...this.consoleLog) > proxy.consoleLogMaxSize) {
-      proxy.consoleLog.splice(0, proxy.consoleLog.length - proxy.consoleLogMaxSize);
+     if (Array.isArray(proxy.consoleLog)) {
+      proxy.consoleLog = [...this.consoleLog, ...proxy.consoleLog];
+      if (proxy.consoleLog.length > proxy.consoleLogMaxSize) {
+       proxy.consoleLog.splice(0, proxy.consoleLog.length - proxy.consoleLogMaxSize);
+      }
      }
     }, 50);
    }

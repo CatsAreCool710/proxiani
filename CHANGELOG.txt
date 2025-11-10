@@ -1,3 +1,6 @@
+Version 2.3.24-testing, updated 2025-11-10:
+* Updated some things to make this run better on latest node. Notably console printing and default config to allow listening on IPV4 and 6 for localhost.
+
 Version 2.3.22, released 2021-03-31:
 * Removed the Proxiani alias. It's easier to just type PX.
 
